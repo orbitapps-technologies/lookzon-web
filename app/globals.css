@@ -1,4 +1,4 @@
-/* Lookzon theme · rev 18b */
+/* Lookzon theme · rev 19b */
 @import "tailwindcss";
 
 /* ─────────────────────────────────────────────
@@ -929,6 +929,16 @@ h1 em, h2 em, h3 em {
 .fb-company { color: #a9b5c0; border-bottom: 1px solid var(--line-strong); transition: color 0.2s, border-color 0.2s; }
 .fb-company:hover { color: var(--mint); border-color: #5eead466; }
 @media (max-width: 1080px) { .fc-tagline { grid-column: 1; } }
+
+
+/* hero: "See how it works" */
+.see-how { gap: 12px; padding-right: 10px; }
+.see-how-icon {
+  width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center;
+  background: rgba(255, 255, 255, 0.08); color: var(--mint); transition: transform 0.3s var(--ease), background 0.25s;
+}
+.see-how-icon .icon { width: 15px; height: 15px; }
+.see-how:hover .see-how-icon { transform: translateY(3px); background: rgba(94, 234, 212, 0.14); }
 
 /* modal */
 .modal-backdrop {

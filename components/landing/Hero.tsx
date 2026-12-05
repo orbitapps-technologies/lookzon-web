@@ -1,12 +1,9 @@
 "use client";
-import Image from "next/image";
 import { Fragment, useEffect, useRef, useState, type PointerEvent } from "react";
 import { AnimatePresence, m, useInView, useMotionValue, useSpring, useTransform } from "motion/react";
-import { Dialog } from "../ui/dialog";
-import { playStoreUrl } from "./data";
 import { useLang } from "./lang";
 import { ease } from "./motion";
-import { Arrow, Icon, PlayBadge } from "./shared";
+import { Icon, PlayBadge } from "./shared";
 
 const copy = {
   hi: {
@@ -51,11 +48,9 @@ const fadeUp = (delay: number) => ({
 export function Hero() {
   const { lang } = useLang();
   const t = copy[lang];
-  const [demo, setDemo] = useState(false);
 
   return (
-    <>
-      <section className="hero" id="top">
+    <section className="hero" id="top">
         <div className="hero-bg" aria-hidden="true" />
         <div className="shell hero-inner">
           <div className="hero-copy">
@@ -71,12 +66,12 @@ export function Hero() {
             </m.p>
             <m.div className="hero-actions" {...fadeUp(0.62)}>
               <PlayBadge />
-              <button className="btn btn-ghost btn-lg" onClick={() => setDemo(true)}>
-                <span className="play-circle">
-                  <Icon name="play" />
+              <a className="btn btn-ghost btn-lg see-how" href="#features">
+                See how it works
+                <span className="see-how-icon">
+                  <Icon name="arrowDown" />
                 </span>
-                Watch the 30-sec demo
-              </button>
+              </a>
             </m.div>
             <m.div className="proof" {...fadeUp(0.74)}>
               <div className="avatars" aria-hidden="true">
@@ -92,34 +87,7 @@ export function Hero() {
           </div>
           <HeroVisual />
         </div>
-      </section>
-
-      <Dialog open={demo} onClose={() => setDemo(false)}>
-        <div className="demo-screen">
-          <Image
-            className="demo-logo"
-            src="/brand/lookzon-mark-192.webp"
-            alt="Lookzon"
-            width={56}
-            height={56}
-          />
-          <h3>
-            Your family,
-            <br />
-            <em>in the know.</em>
-          </h3>
-          <div className="demo-wave" aria-hidden="true">
-            {[1, 2, 3, 4, 5, 6, 7].map((n) => (
-              <b key={n} />
-            ))}
-          </div>
-        </div>
-        <p>Lookzon keeps the important things close — without keeping you glued to your phone.</p>
-        <a className="btn btn-primary btn-lg" href={playStoreUrl}>
-          Get Lookzon on Google Play <Arrow />
-        </a>
-      </Dialog>
-    </>
+    </section>
   );
 }
 

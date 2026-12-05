@@ -35,6 +35,7 @@ const paths = {
     <path d="M6 16v-5a6 6 0 0 1 12 0v5M4 16h16M10 20h4M12 2v2M3.5 6 5 7M20.5 6 19 7" />
   ),
   arrow: <path d="M7 17 17 7M8 7h9v9" />,
+  arrowDown: <path d="M12 5v14M6 13l6 6 6-6" />,
   check: <path d="m5 12 4.5 4.5L19 7" />,
   play: <path d="M7 4.5v15l12.5-7.5z" fill="currentColor" stroke="none" />,
   spark: (
