@@ -2,6 +2,7 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { ImageResponse } from "next/og";
 
+export const dynamic = "force-static";
 export const alt = "Lookzon — family safety app with live location, crash detection and a Hindi voice assistant";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";

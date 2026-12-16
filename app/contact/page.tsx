@@ -14,7 +14,7 @@ export default function Contact() {
       sections={[
         [
           "Support",
-          "Email support@lookzon.com and include the phone number or account email associated with your account.",
+          "Email support@orbitappstechnologiesllp.com and include the phone number or account email associated with your account.",
         ],
         [
           "Response time",

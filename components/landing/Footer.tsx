@@ -22,6 +22,7 @@ const columns = [
       ["#faq", "FAQ"],
       ["/contact", "Contact us"],
       ["/refund-policy", "Refund policy"],
+      ["/shipping-policy", "Shipping policy"],
     ],
   },
   {
@@ -98,13 +99,13 @@ export function Footer() {
               The family safety app built for India — live location, crash alerts and a voice
               assistant that speaks your language.
             </p>
-            <a className="footer-mail" href="mailto:Lookzonsupport@gmail.com">
+            <a className="footer-mail" href="mailto:support@orbitappstechnologiesllp.com">
               <span className="fm-icon">
                 <Icon name="mail" />
               </span>
               <span>
                 <small>Write to us</small>
-                Lookzonsupport@gmail.com
+                support@orbitappstechnologiesllp.com
               </span>
             </a>
             <div className="footer-badges">

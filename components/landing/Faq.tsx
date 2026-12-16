@@ -14,7 +14,7 @@ export function Faq() {
         </h2>
         <p className="lead">
           Still curious? Write to us at{" "}
-          <a href="mailto:Lookzonsupport@gmail.com">Lookzonsupport@gmail.com</a> — a real person
+          <a href="mailto:support@orbitappstechnologiesllp.com">support@orbitappstechnologiesllp.com</a> — a real person
           replies.
         </p>
       </Reveal>
